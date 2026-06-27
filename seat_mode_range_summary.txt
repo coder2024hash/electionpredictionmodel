@@ -1,0 +1,16 @@
+Party Most Probable Seat Counts and Ranges:
+RJD: Mode = 101.0, Range = [90.0 - 115.0]
+BJP: Mode = 61.0, Range = [51.0 - 72.0]
+JDU: Mode = 19.0, Range = [13.0 - 32.0]
+JanSuraaj: Mode = 19.0, Range = [11.0 - 26.0]
+INC: Mode = 9.0, Range = [3.0 - 18.0]
+LJP: Mode = 12.0, Range = [5.0 - 20.0]
+CPIML: Mode = 9.0, Range = [3.0 - 15.0]
+Others: Mode = 5.0, Range = [5.0 - 5.0]
+CPI: Mode = 3.0, Range = [1.0 - 4.0]
+CPIM: Mode = 2.0, Range = [1.0 - 3.0]
+
+Alliance Most Probable Seat Counts and Ranges:
+MGB: Mode = 122, Range = [113 - 138]
+NDA: Mode = 93, Range = [81 - 113]
+Others: Mode = 24, Range = [16 - 31]

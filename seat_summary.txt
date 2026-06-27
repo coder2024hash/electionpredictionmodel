@@ -1,0 +1,16 @@
+Total Seats Won by Each Party:
+BJP: 57
+CPI: 3
+CPIM: 2
+CPIML: 6
+INC: 12
+JDU: 23
+JanSuraaj: 16
+LJP: 11
+Others: 5
+RJD: 108
+
+Total Seats Won by Each Alliance:
+MGB: 131
+NDA: 91
+Others: 21
